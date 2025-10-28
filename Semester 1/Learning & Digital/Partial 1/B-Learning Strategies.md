@@ -1,0 +1,13 @@
+---
+tags: WIP
+---
+- Changes of Class
+- Change of Classroom
+- Change of mindset
+- [[Inverted Classroom]]
+- Flexible
+- “Auto-Mixed” Model
+- Virtual Enrichment
+- Mixes Digital and Phisical wolds
+- Uses the [[Information and Communication Technologies]]
+- Student has an active role
